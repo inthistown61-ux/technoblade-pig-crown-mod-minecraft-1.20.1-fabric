@@ -3,12 +3,9 @@
   "id": "pigcrown",
   "version": "1.0.0",
   "name": "Pig Crown",
-  "description": "A tribute: pigs named Technoblade wear a crown and never die.",
+  "description": "Pigs named Technoblade can't be killed.",
   "environment": "*",
-  "entrypoints": {
-    "main": ["com.pigcrown.PigCrown"],
-    "client": ["com.pigcrown.PigCrownClient"]
-  },
+  "entrypoints": { "main": ["com.pigcrown.PigCrown"] },
   "mixins": ["pigcrown.mixins.json"],
   "accessWidener": "pigcrown.accesswidener",
   "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17", "fabric-api": "*" }
